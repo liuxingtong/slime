@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Search-R1: step through generate and reward (mock services)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/search-r1/debug_trace.py",
+      "console": "integratedTerminal",
+      "stopOnEntry": true,
+      "justMyCode": false,
+      "python": "/Users/edy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+    },
+    {
+      "name": "ReTool: parse tool call (mock execution)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/search-r1/debug_compare.py",
+      "args": ["--mode", "retool"],
+      "console": "integratedTerminal",
+      "stopOnEntry": true,
+      "justMyCode": false,
+      "python": "/Users/edy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+    },
+    {
+      "name": "SFT: inspect message masks (mock tokenizer)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/search-r1/debug_compare.py",
+      "args": ["--mode", "sft"],
+      "console": "integratedTerminal",
+      "stopOnEntry": true,
+      "justMyCode": false,
+      "python": "/Users/edy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+    }
+  ]
+}
